@@ -372,6 +372,28 @@
       "min_error": "This item has a minimum of {{ min }}",
       "max_error": "This item has a maximum of {{ max }}",
       "step_error": "You can only add this item in increments of {{ step }}"
+    },
+    "todo_widget": {
+      "name": "Todo Widget",
+      "input_label": "Add new todo",
+      "input_placeholder": "What needs to be done?",
+      "add_button": "Add",
+      "list_label": "Todo list",
+      "empty_state": "No todos yet. Add one above to get started!",
+      "settings": {
+        "heading": {
+          "label": "Heading"
+        },
+        "description": {
+          "label": "Description"
+        },
+        "max_items": {
+          "label": "Maximum number of items"
+        }
+      },
+      "presets": {
+        "name": "Todo Widget"
+      }
     }
   },
   "localization": {
